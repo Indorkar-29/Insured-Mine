@@ -1,0 +1,8 @@
+node_modules/
+.env
+uploads/
+*.log
+# Real data sheets hold personal data. Only the fake sample is committed.
+*.csv
+*.xlsx
+!sample-data/sample.csv
